@@ -88,6 +88,7 @@ body {
 }
 
 /*Page INSCRIPTION*/
+
 .lesInputs {
   display: flex;
   flex-direction: column;
@@ -126,4 +127,5 @@ select{
 p {
   font-size: 30px;
   margin-bottom: 5px;
+  font-weight: bold;
 }
