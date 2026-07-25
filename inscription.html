@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" type="text/css" href="styles/style.css" />
+    <title>Page d'inscription</title>
+  </head>
+  <body>
+    <section class="container">
+      <div class="centrer-la-page">
+        <header>
+          <nav>
+            <a href="index.html" class="logo">
+              <h2>Les nouvelles vies</h2>
+            </a>
+            <a href="inscription.html" class="logo">
+              <h2>Inscription</h2>
+            </a>
+          </nav>
+        </header>
+        <div class="lesInputs">
+          <div>
+            <label for="fisrt">Premier nombre</label>
+            <input
+              class="input"
+              type="number"
+              id="fisrt"
+              placeholder="Entrez un nombre"
+            />
+          </div>
+          <div>
+            <label for="second">Second nombre</label>
+            <input
+              class="input"
+              type="number"
+              id="second"
+              placeholder="Entrez un nombre"
+            />
+          </div>
+          <div>
+            <label for="operation">Opération</label>
+            <select class="input" name="selecteur" id="operation" required>
+              <option value="">Selectionnez une opération</option>
+              <option value="addition">Addition (+)</option>
+              <option value="soustraction">Soustraction (-)</option>
+              <option value="multiplication">Multiplication (x)</option>
+              <option value="division">Division (/)</option>
+              <option value="modulo">Modulo (%)</option>
+            </select>
+          </div>
+          <button
+            type="button"
+            onclick="calculer"
+            class="btn btn-primary button2 "
+          >
+            Calculer
+          </button>
+          <p id="resultat">Résultat</p>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
