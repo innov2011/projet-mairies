@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fetchs des users</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" type="text/css" href="styles/style-users.css">
+  </head>
+  <body onload="fetchUsers()">
+    <section class="container">
+      <header>
+        <nav class="nav nav-fill">
+          <a href="users.html" class="nav-link">
+            <h2>Utilisateurs</h2>
+          </a>
+          <a href="index.html" class="nav-link">
+            <h2>Les nouvelles vies</h2>
+          </a>
+          <a href="inscription.html" class="nav-link">
+            <h2>Inscription</h2>
+          </a>
+        </nav>
+      </header>
+      <div>
+        <table class="table table-striped table align-middle">
+          <thead>
+            <th>Nom</th>
+            <th>Telephone</th>
+            <th>E-mail</th>
+            <th>Nom-d-utilisateur</th>
+            <th>Site web</th>
+          </thead>
+          <tbody id="users-body"></tbody>
+        </table>
+      </div>
+      <h2>Utilisatuer en grille</h2>
+      <div id="users-grid" class="gusers-grid row row-cols-1 row-cols-2 row-cols-3 g-4 " onload="fetchUsersGrid()"></div>
+    </section>
+
+    <script type="text/javascript" src="javascript/les-users.js"></script>
+  </body>
+</html>
